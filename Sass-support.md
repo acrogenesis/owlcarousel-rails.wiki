@@ -1,0 +1,5 @@
+### to import into sass structure just add:
+
+    @import "owl.carousel";
+    @import "owl.theme.default";
+    // or @import "owl.theme.green";
